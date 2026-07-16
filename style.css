@@ -1,0 +1,1399 @@
+.navbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:20px 8%;
+
+background:#1b5e20;
+
+color:white;
+
+}
+
+
+.logo{
+
+display:flex;
+align-items:center;
+
+gap:15px;
+
+}
+
+
+.logo img{
+
+width:50px;
+height:50px;
+
+border-radius:50%;
+
+}
+
+
+
+.nav-links{
+
+display:flex;
+
+gap:30px;
+
+list-style:none;
+
+}
+
+
+
+.nav-links a{
+
+color:white;
+
+text-decoration:none;
+
+font-size:18px;
+
+}
+
+
+.hero{
+
+height:90vh;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+.hero video{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+
+.hero-content{
+
+position:relative;
+
+z-index:2;
+
+color:white;
+
+padding:200px 10%;
+
+}
+
+
+
+.hero-content h1{
+
+font-size:60px;
+
+}
+
+
+.search-box{
+
+margin-top:30px;
+
+}
+
+
+.search-box input{
+
+width:400px;
+
+padding:15px;
+
+border-radius:30px;
+
+border:none;
+
+}.destination-page{
+
+padding:80px 8%;
+
+text-align:center;
+
+}
+
+
+.destination-page h1{
+
+font-size:45px;
+
+margin-bottom:50px;
+
+}
+
+
+.cards{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(300px,1fr));
+
+gap:30px;
+
+}
+
+
+
+.card{
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:
+0 5px 20px rgba(0,0,0,.15);
+
+}
+
+
+
+.card img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+}
+
+
+
+.card h3{
+
+font-size:25px;
+
+margin:20px;
+
+}
+
+
+
+.card p{
+
+padding:0 20px 15px;
+
+color:#555;
+
+}#searchInput{
+
+width:400px;
+
+padding:15px;
+
+margin-bottom:40px;
+
+border-radius:30px;
+
+border:1px solid #ccc;
+
+font-size:16px;
+
+}.details-container{
+
+padding:80px 10%;
+
+text-align:center;
+
+}
+
+
+
+.detail-image{
+
+width:80%;
+
+max-width:900px;
+
+height:450px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+}
+
+
+
+#destination-details h1{
+
+font-size:45px;
+
+margin:30px;
+
+}
+
+
+
+#destination-details p{
+
+font-size:18px;
+
+line-height:1.8;
+
+max-width:800px;
+
+margin:auto;
+
+}
+
+
+.eco-score{
+
+margin:30px auto;
+
+padding:30px;
+
+background:#e8f5e9;
+
+border-radius:20px;
+
+max-width:300px;
+
+}
+
+
+.eco-score h2{
+
+font-size:50px;
+
+color:#2e7d32;
+
+}
+
+
+.eco-score p{
+
+font-size:18px;
+
+font-weight:bold;
+
+}.statistics{
+
+padding:80px 8%;
+
+background:#1b5e20;
+
+color:white;
+
+text-align:center;
+
+}
+
+
+
+.statistics h2{
+
+font-size:40px;
+
+margin-bottom:50px;
+
+}
+
+
+
+.stats-container{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(200px,1fr));
+
+gap:30px;
+
+}
+
+
+
+.stat-box{
+
+background:white;
+
+color:#333;
+
+padding:40px;
+
+border-radius:20px;
+
+}
+
+
+
+.stat-box h1{
+
+font-size:55px;
+
+color:#2e7d32;
+
+}
+
+
+
+.stat-box p{
+
+font-size:20px;
+
+}.hero{
+
+height:90vh;
+position:relative;
+overflow:hidden;
+
+}
+
+
+.hero video{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+}
+
+
+
+.hero-overlay{
+
+position:relative;
+
+z-index:2;
+
+color:white;
+
+padding:220px 10%;
+
+}
+
+
+.hero-overlay h1{
+
+font-size:60px;
+
+}
+
+
+.hero-overlay p{
+
+font-size:22px;
+
+}footer{
+
+background:#1b5e20;
+
+color:white;
+
+text-align:center;
+
+padding:40px;
+
+
+}
+
+
+footer a{
+
+color:white;
+
+margin:15px;
+
+text-decoration:none;
+
+}.hero::after{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,0.4);
+
+}/* ==========================
+   HERO OVERLAY
+========================== */
+
+.hero-overlay{
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    z-index: 2;
+    color: white;
+}
+
+.hero-overlay h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero-overlay p{
+    font-size: 22px;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+.search-box{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-box input{
+    width: 350px;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.search-box button{
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #2e7d32;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover{
+    background: #1b5e20;
+}
+
+/* ==========================
+   MAP
+========================== */
+
+.map-section{
+    padding: 70px 10%;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.map-section h2{
+    margin-bottom: 20px;
+    color: #2e7d32;
+    font-size: 36px;
+}
+
+#map{
+    width: 100%;
+    height: 500px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,.2);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+footer h2{
+    margin-bottom:15px;
+}
+
+footer p{
+    margin:10px 0;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-overlay h1{
+        font-size:36px;
+    }
+
+    .hero-overlay p{
+        font-size:18px;
+    }
+
+    .search-box input{
+        width:100%;
+    }
+
+    .detail-image{
+        width:100%;
+        height:250px;
+    }
+
+    #map{
+        height:300px;
+    }
+
+}#favBtn{
+    margin-top:30px;
+    padding:15px 30px;
+    background:#e53935;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+#favBtn:hover{
+    background:#c62828;
+}#favBtn{
+
+    margin-top:30px;
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#e53935;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#favBtn:hover{
+
+    background:#c62828;
+
+}.calculator{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.calculator h1{
+    font-size:42px;
+    color:#2e7d32;
+}
+
+.calculator input,
+.calculator select{
+    width:300px;
+    padding:15px;
+    margin:15px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+.calculator button{
+    padding:15px 30px;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.calculator button:hover{
+    background:#1b5e20;
+}
+
+#result{
+    margin-top:40px;
+    background:#e8f5e9;
+    padding:30px;
+    border-radius:15px;
+    max-width:500px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+#result h2{
+    color:#2e7d32;
+    font-size:40px;
+}/* ==========================
+   HOMEPAGE SABAH MAP
+========================== */
+
+.home-map{
+
+    padding:80px 8%;
+
+    text-align:center;
+
+}
+
+
+.home-map h2{
+
+    font-size:40px;
+
+    margin-bottom:40px;
+
+    color:#2e7d32;
+
+}
+
+
+#sabahMap{
+
+    width:100%;
+
+    height:600px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.2);
+
+}/* =====================
+   NEW DESTINATION CARD
+===================== */
+
+
+.card{
+
+position:relative;
+
+transition:.4s;
+
+}
+
+
+
+.card:hover{
+
+transform:translateY(-15px);
+
+box-shadow:
+0 15px 35px rgba(0,0,0,.25);
+
+}
+
+
+
+
+.card-content{
+
+padding:25px;
+
+}
+
+
+
+
+
+.category-badge{
+
+
+display:inline-block;
+
+
+background:#2e7d32;
+
+
+color:white;
+
+
+padding:8px 15px;
+
+
+border-radius:20px;
+
+
+font-size:14px;
+
+
+margin-bottom:15px;
+
+
+}
+
+
+
+
+.eco-badge{
+
+
+background:#e8f5e9;
+
+
+color:#1b5e20;
+
+
+padding:12px;
+
+
+border-radius:15px;
+
+
+margin:15px 0;
+
+
+font-weight:bold;
+
+
+}
+
+
+
+
+.card button{
+
+
+background:#1b5e20;
+
+
+color:white;
+
+
+border:none;
+
+
+padding:12px 25px;
+
+
+border-radius:25px;
+
+
+cursor:pointer;
+
+
+font-size:16px;
+
+
+transition:.3s;
+
+
+}
+
+
+
+
+.card button:hover{
+
+
+background:#2e7d32;
+
+
+
+}/* DESTINATION SEARCH */
+
+.destination-search{
+
+display:flex;
+
+justify-content:center;
+
+margin-bottom:50px;
+
+}
+
+
+.destination-search input{
+
+
+width:450px;
+
+padding:15px 25px;
+
+border-radius:40px;
+
+border:1px solid #ccc;
+
+font-size:16px;
+
+outline:none;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+
+}
+
+
+.destination-search input:focus{
+
+border-color:#2e7d32;
+
+}
+
+
+
+/* SUBTITLE */
+
+.subtitle{
+
+font-size:18px;
+
+color:#666;
+
+margin-bottom:40px;
+
+
+}.featured-section{
+
+padding:80px 8%;
+
+text-align:center;
+
+}
+
+
+.featured-section h2{
+
+font-size:40px;
+
+color:#1b5e20;
+
+}
+
+
+
+.view-btn{
+
+display:inline-block;
+
+margin-top:40px;
+
+padding:15px 35px;
+
+background:#1b5e20;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:30px;
+
+}
+
+
+.view-btn:hover{
+
+background:#2e7d32;
+
+}.statistics{
+
+padding:80px 8%;
+
+background:#1b5e20;
+
+color:white;
+
+text-align:center;
+
+}
+
+
+
+.statistics h2{
+
+font-size:40px;
+
+margin-bottom:50px;
+
+}
+
+
+
+.stats-container{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(200px,1fr));
+
+gap:30px;
+
+}
+
+
+
+.stat-box{
+
+background:white;
+
+color:#333;
+
+padding:40px;
+
+border-radius:20px;
+
+}
+
+
+
+.stat-box h1{
+
+font-size:55px;
+
+color:#2e7d32;
+
+}
+
+
+
+.stat-box p{
+
+font-size:20px;
+
+}.hero{
+
+height:90vh;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+
+.hero video{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+
+
+/* dark overlay */
+
+.hero::after{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,0.45);
+
+}
+
+
+
+.hero-overlay{
+
+position:absolute;
+
+top:50%;
+
+left:10%;
+
+transform:translateY(-50%);
+
+z-index:2;
+
+color:white;
+
+}
+
+
+
+.hero-overlay h1{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
+
+
+
+.hero-overlay p{
+
+font-size:22px;
+
+max-width:600px;
+
+}
+
+
+
+.hero-btn{
+
+display:inline-block;
+
+margin-top:30px;
+
+padding:15px 35px;
+
+background:#2e7d32;
+
+color:white;
+
+border-radius:30px;
+
+text-decoration:none;
+
+}/* ==========================
+ABOUT PAGE
+========================== */
+
+
+.about-hero{
+
+height:60vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+background:#1b5e20;
+
+color:white;
+
+padding:20px;
+
+}
+
+
+.about-hero h1{
+
+font-size:60px;
+
+}
+
+
+
+.about-hero p{
+
+font-size:22px;
+
+max-width:700px;
+
+}
+
+
+
+
+
+.about-section{
+
+padding:80px 10%;
+
+text-align:center;
+
+}
+
+
+
+.about-section h2,
+.culture-section h2,
+.food-section h2{
+
+font-size:40px;
+
+color:#1b5e20;
+
+}
+
+
+
+.about-section p{
+
+max-width:900px;
+
+margin:auto;
+
+font-size:18px;
+
+line-height:1.8;
+
+}
+
+
+
+
+/* CULTURE */
+
+
+.culture-section{
+
+padding:80px 8%;
+
+background:#f1f8e9;
+
+text-align:center;
+
+}
+
+
+
+.culture-container,
+.food-container{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+
+
+.culture-card,
+.food-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,.1);
+
+}
+
+
+
+.culture-card h3,
+.food-card h3{
+
+color:#2e7d32;
+
+font-size:25px;
+
+}
+
+
+
+
+
+/* FOOD */
+
+
+.food-section{
+
+padding:80px 8%;
+
+text-align:center;
+
+}.weather-section{
+
+padding:70px 8%;
+
+text-align:center;
+
+background:#e8f5e9;
+
+}
+
+
+
+.weather-section h2{
+
+font-size:40px;
+
+color:#1b5e20;
+
+}
+
+
+
+.weather-box{
+
+background:white;
+
+max-width:350px;
+
+margin:auto;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:
+0 5px 20px rgba(0,0,0,.15);
+
+}
+
+
+
+.weather-box p{
+
+font-size:22px;
+
+
+}.planner-section{
+
+padding:80px 8%;
+
+background:#f1f8e9;
+
+text-align:center;
+
+}
+
+
+
+.planner-section h2{
+
+font-size:40px;
+
+color:#1b5e20;
+
+}
+
+
+
+.planner-box{
+
+background:white;
+
+padding:40px;
+
+max-width:500px;
+
+margin:40px auto;
+
+border-radius:20px;
+
+box-shadow:
+0 5px 20px rgba(0,0,0,.15);
+
+}
+
+
+
+.planner-box input,
+.planner-box select{
+
+width:90%;
+
+padding:15px;
+
+margin:10px;
+
+border-radius:10px;
+
+border:1px solid #ccc;
+
+}
+
+
+
+.planner-box button{
+
+padding:15px 35px;
+
+background:#1b5e20;
+
+color:white;
+
+border:none;
+
+border-radius:30px;
+
+cursor:pointer;
+
+}
+
+
+
+.itinerary-card{
+
+background:white;
+
+padding:40px;
+
+margin:auto;
+
+max-width:700px;
+
+border-radius:20px;
+
+text-align:left;
+
+box-shadow:
+0 5px 20px rgba(0,0,0,.15);
+
+}
+
+
+
+.itinerary-card h2{
+
+color:#2e7d32;
+
+}

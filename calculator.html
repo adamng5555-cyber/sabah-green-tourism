@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eco Travel Calculator</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+
+<div class="logo">
+<h2>🌿 Green Sabah</h2>
+</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="favourites.html">❤️ Favourites</a></li>
+<li><a href="calculator.html">🌱 Eco Calculator</a></li>
+<li><a href="about.html">About Sabah</a></li>
+
+</ul>
+
+</nav>
+</header>
+
+<section class="calculator">
+
+<h1>🌱 Eco Travel Calculator</h1>
+
+<p>Estimate your carbon emissions based on your travel distance.</p>
+
+<input
+type="number"
+id="distance"
+placeholder="Enter distance (KM)"
+>
+
+<select id="transport">
+
+<option value="0.21">🚗 Car</option>
+<option value="0.08">🚌 Bus</option>
+<option value="0.04">🚆 Train</option>
+<option value="0">🚲 Bicycle</option>
+<option value="0">🚶 Walking</option>
+
+</select>
+
+<button onclick="calculateEco()">
+Calculate
+</button>
+
+<div id="result"></div>
+
+</section>
+
+<script src="js/calculator.js"></script>
+
+</body>
+</html>
